@@ -1,0 +1,11 @@
+name = "mojang-api-proxy"
+main = "src/worker.js"
+compatibility_date = "2026-08-18"
+
+# 如需通过环境变量覆盖官方上游，可取消注释并修改：
+# [vars]
+# MOJANG_AUTH_BASE_URL = "https://authserver.mojang.com"
+# MOJANG_ACCOUNT_BASE_URL = "https://api.mojang.com"
+# MOJANG_SESSION_BASE_URL = "https://sessionserver.mojang.com"
+# MINECRAFT_SERVICES_BASE_URL = "https://api.minecraftservices.com"
+# MOJANG_PROFILES_BASE_URL = "https://api.mojang.com"

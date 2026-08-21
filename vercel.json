@@ -1,0 +1,78 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "bun install",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/home"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/api/home"
+    },
+    {
+      "source": "/authenticate",
+      "destination": "/api/proxy?__mojang_path=/authenticate"
+    },
+    {
+      "source": "/refresh",
+      "destination": "/api/proxy?__mojang_path=/refresh"
+    },
+    {
+      "source": "/validate",
+      "destination": "/api/proxy?__mojang_path=/validate"
+    },
+    {
+      "source": "/invalidate",
+      "destination": "/api/proxy?__mojang_path=/invalidate"
+    },
+    {
+      "source": "/signout",
+      "destination": "/api/proxy?__mojang_path=/signout"
+    },
+    {
+      "source": "/user/:path*",
+      "destination": "/api/proxy?__mojang_path=/user/:path*"
+    },
+    {
+      "source": "/users/profiles/minecraft/:path*",
+      "destination": "/api/proxy?__mojang_path=/users/profiles/minecraft/:path*"
+    },
+    {
+      "source": "/profiles/minecraft",
+      "destination": "/api/proxy?__mojang_path=/profiles/minecraft"
+    },
+    {
+      "source": "/session/:path*",
+      "destination": "/api/proxy?__mojang_path=/session/:path*"
+    },
+    {
+      "source": "/publickeys",
+      "destination": "/api/proxy?__mojang_path=/publickeys"
+    },
+    {
+      "source": "/player/:path*",
+      "destination": "/api/proxy?__mojang_path=/player/:path*"
+    },
+    {
+      "source": "/privacy/blocklist",
+      "destination": "/api/proxy?__mojang_path=/privacy/blocklist"
+    },
+    {
+      "source": "/friends",
+      "destination": "/api/proxy?__mojang_path=/friends"
+    },
+    {
+      "source": "/presence",
+      "destination": "/api/proxy?__mojang_path=/presence"
+    },
+    {
+      "source": "/events",
+      "destination": "/api/proxy?__mojang_path=/events"
+    },
+    {
+      "source": "/minecraft/profile/lookup/:path*",
+      "destination": "/api/proxy?__mojang_path=/minecraft/profile/lookup/:path*"
+    }
+  ]
+}
